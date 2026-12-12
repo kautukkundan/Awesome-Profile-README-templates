@@ -59,3 +59,7 @@
 - **Website**: `https://your-domain.dev`
 - **GitHub**: `https://github.com/YOUR_GITHUB_USERNAME`
 - **Card Source (MIT / Self-Hostable)**: [autohorsetoplab/autohorse](https://github.com/autohorsetoplab/autohorse)
+
+---
+
+⭐️ From [autohorsetoplab](https://github.com/autohorsetoplab)
